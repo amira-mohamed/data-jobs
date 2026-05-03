@@ -7,6 +7,7 @@ This project extracts job data from an API, processes it, and stores it for anal
 - Python
 - Requests
 - Pandas
+- CSV/Excel
 - PostgreSQL
 
 ## 🔄 Pipeline Steps
